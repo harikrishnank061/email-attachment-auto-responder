@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "email-attachment-auto-responder"
+version = "1.0.0"
+description = "Save allowed email attachments and acknowledge their senders"
+requires-python = ">=3.11"
+
+[project.scripts]
+email-auto-responder = "email_automation.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["email_automation*"]
